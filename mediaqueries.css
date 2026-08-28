@@ -203,6 +203,10 @@
     grid-template-columns: 1fr;
   }
 
+  .timeline-item.current {
+    padding-right: 30px;
+  }
+
   .skills-panel {
     position: static;
   }
@@ -380,10 +384,29 @@
     padding-left: 27px;
   }
 
+  .timeline-item.current {
+    padding: 28px 20px 24px 38px;
+  }
+
+  .timeline-item.current::before {
+    top: 35px;
+    left: 17px;
+  }
+
+  .timeline-item.current::after {
+    top: -10px;
+    right: 10px;
+    font-size: 82px;
+  }
+
   .timeline-meta {
     display: grid;
     justify-content: start;
     gap: 4px;
+  }
+
+  .role-focus {
+    grid-template-columns: 1fr;
   }
 
   .skills-panel {
