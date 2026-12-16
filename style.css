@@ -206,7 +206,7 @@ li {
 }
 
 .desktop-nav a,
-.nav-resume,
+.nav-cta,
 .footer-links a {
   position: relative;
 }
@@ -234,7 +234,7 @@ li {
   transform-origin: left;
 }
 
-.nav-resume {
+.nav-cta {
   justify-self: end;
   display: inline-flex;
   align-items: center;
@@ -247,7 +247,7 @@ li {
   transition: background 200ms ease, color 200ms ease;
 }
 
-.nav-resume:hover {
+.nav-cta:hover {
   background: var(--ink);
   color: var(--white);
 }
