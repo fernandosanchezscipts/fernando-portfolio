@@ -71,6 +71,10 @@
     grid-template-columns: 1.1fr 0.9fr;
   }
 
+  .featured-project-alt {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
   .morales-content {
     grid-template-columns: 1fr;
     align-content: center;
@@ -248,6 +252,14 @@
 
   .featured-project {
     grid-template-columns: 1fr;
+  }
+
+  .featured-project-alt .featured-project-copy {
+    order: 0;
+  }
+
+  .cbc-preview {
+    min-height: 560px;
   }
 
   .morales-preview {
@@ -478,6 +490,10 @@
     min-height: 560px;
   }
 
+  .cbc-preview {
+    min-height: 0;
+  }
+
   .morales-bar {
     padding: 17px;
   }
@@ -508,12 +524,12 @@
     padding: 15px;
   }
 
-  .morales-status {
+  .preview-status {
     padding: 14px 16px;
     font-size: 8.5px;
   }
 
-  .morales-status span {
+  .preview-status span {
     display: grid;
     gap: 1px;
   }
