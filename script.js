@@ -62,3 +62,30 @@ if (window.location.hash || reducedMotion || !("IntersectionObserver" in window)
 
   revealItems.forEach((item) => revealObserver.observe(item));
 }
+
+// Highlight the nav link for the section in the middle of the screen.
+const navLinks = document.querySelectorAll('.desktop-nav a[href^="#"]');
+const spySections = document.querySelectorAll("main > section[id]");
+
+if (navLinks.length && "IntersectionObserver" in window) {
+  const setCurrent = (id) => {
+    navLinks.forEach((link) => {
+      if (link.getAttribute("href") === `#${id}`) {
+        link.setAttribute("aria-current", "location");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  };
+
+  const spy = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) setCurrent(entry.target.id);
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+
+  spySections.forEach((section) => spy.observe(section));
+}
