@@ -8,6 +8,7 @@
       name="description"
       content="Fernando Sanchez is a software engineer in San Antonio, Texas, building full-stack applications, backend services, and workflow automation with TypeScript, Python, SQL, and AI-assisted development."
     />
+    <meta name="author" content="Fernando Sanchez" />
     <meta name="theme-color" content="#f4f1e9" />
     <link rel="canonical" href="https://fernandosanchez.vercel.app/" />
 
@@ -67,9 +68,16 @@
           <a href="#contact">Contact</a>
         </div>
 
-        <a class="nav-cta" href="https://github.com/fernandosanchezscipts" target="_blank" rel="noopener">
-          GitHub <span aria-hidden="true">↗</span>
-        </a>
+        <div class="nav-actions">
+          <button class="palette-trigger" type="button" aria-label="Search this site" aria-haspopup="dialog" aria-controls="palette" aria-keyshortcuts="Meta+K Control+K">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <span class="palette-trigger-label">Search</span>
+            <kbd class="shortcut-key">⌘K</kbd>
+          </button>
+          <a class="nav-cta" href="https://github.com/fernandosanchezscipts" target="_blank" rel="noopener">
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
 
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
           <span class="sr-only">Toggle navigation</span>
@@ -84,21 +92,22 @@
         <a href="#contact">Contact</a>
         <a href="https://github.com/fernandosanchezscipts" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
+      <div class="scroll-progress" aria-hidden="true"><span></span></div>
     </header>
 
     <main id="main-content">
       <section class="hero shell" id="intro" aria-labelledby="hero-title">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Software engineer · <span class="nowrap">Full-stack</span> · Automation · <span class="nowrap">AI-assisted</span> development</p>
-          <h1 id="hero-title">Software that makes complex work <em>simpler.</em></h1>
-          <p class="hero-intro">
+        <div class="hero-copy">
+          <p class="eyebrow intro">Software engineer · <span class="nowrap">Full-stack</span> · Automation · <span class="nowrap">AI-assisted</span> development</p>
+          <h1 id="hero-title" class="hero-title"><span class="w" style="--i: 0">Software</span> <span class="w" style="--i: 1">that</span> <span class="w" style="--i: 2">makes</span> <span class="w" style="--i: 3">complex</span> <span class="w" style="--i: 4">work</span> <em class="w" style="--i: 5">simpler.<svg class="scribble" viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M4 15C40 7 86 4 130 8s72 10 86 1" /></svg></em></h1>
+          <p class="hero-intro intro" style="--d: 520ms">
             I build full-stack applications, backend services, and workflow automation with TypeScript, Python, and SQL, using AI-assisted workflows to deliver faster while owning the design, testing, and deployment.
           </p>
-          <div class="hero-actions">
+          <div class="hero-actions intro" style="--d: 640ms">
             <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
             <a class="button button-secondary" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
           </div>
-          <div class="hero-proof">
+          <div class="hero-proof intro" style="--d: 760ms">
             <div><strong>Full-stack</strong><span>TypeScript, Python, SQL</span></div>
             <div><strong>AI-assisted</strong><span>Reviewed and tested</span></div>
             <div><strong>In production</strong><span>Apps with real users</span></div>
@@ -106,7 +115,7 @@
           </div>
         </div>
 
-        <div class="hero-visual reveal">
+        <div class="hero-visual intro-visual">
           <div class="portrait-wrap">
             <div class="portrait-orbit" aria-hidden="true"></div>
             <img src="Logos/profile-pic.webp" alt="Portrait of Fernando Sanchez" width="327" height="327" fetchpriority="high" />
@@ -149,7 +158,7 @@
               My background is in business operations, where accuracy and process matter. Over five years at <span class="nowrap">H-E-B</span>, across store operations, procurement, item setup, DSD, and compliance, I've learned how the business runs and where software makes the biggest difference.
             </p>
             <p>
-              Today I build automation for my team. I also develop and maintain production web applications for a local rental business and a multi-campus church in San Antonio, owning everything from the database and backend logic to the interface and deployment.
+              Today I build automation for my team and keep the Procurement Support domain's website current. I also develop and maintain production web applications for a local rental business and a multi-campus church in San Antonio, owning everything from the database and backend logic to the interface and deployment.
             </p>
 
             <ul class="capabilities" aria-label="Capabilities">
@@ -197,7 +206,7 @@
               <p class="eyebrow">02 · Experience</p>
               <h2 id="experience-title">Where operations meet <em>engineering.</em></h2>
             </div>
-            <p>Five years at <span class="nowrap">H-E-B</span>, progressing from store operations to product compliance, where I now build the automation and reporting that support the team.</p>
+            <p>Five years at <span class="nowrap">H-E-B</span>, progressing from store operations to product compliance, where I now build automation and reporting and maintain the Procurement Support domain's website.</p>
           </div>
 
           <div class="experience-layout">
@@ -207,17 +216,19 @@
                 <p class="role-status"><span aria-hidden="true"></span>Current role</p>
                 <h3>Product Compliance Analyst</h3>
                 <p class="role-company">H-E-B</p>
-                <p class="role-summary">Ensure accurate product classification and compliance decisions while building automation that streamlines team workflows.</p>
+                <p class="role-summary">Ensure accurate product classification and compliance decisions while building automation and internal tools that streamline team workflows.</p>
                 <ul>
                   <li>Built an automation that processes weekly Direct Store Delivery (DSD) files, organizing data by department, generating a summary view, and validating input so malformed files fail early. Authored the procedure documentation for team-wide use.</li>
                   <li>Contributing to the design and architecture of an upcoming automation that integrates Salesforce with an internal <span class="nowrap">H-E-B</span> application.</li>
-                  <li>Build reporting on inventory, supplier activity, procurement cases, and item setup trends, and maintain Salesforce reports and dashboards for the Indirect team.</li>
+                  <li>Maintain the internal website for the Procurement Support domain, keeping its content accurate and current.</li>
+                  <li>Build reporting on inventory, supplier activity, procurement cases, and item setup trends, and maintain the Salesforce reports and dashboards that track them.</li>
                   <li>Evaluate product eligibility for tax, benefits-program, and compliance classifications in accordance with state and federal requirements.</li>
                   <li>Prioritize and assign cases, mentor junior associates, and partner with internal teams and vendors to resolve data discrepancies.</li>
                 </ul>
                 <div class="role-focus" aria-label="Focus areas">
                   <span><small>Automation</small>Workflow tooling</span>
-                  <span><small>Reporting</small>Cases + item data</span>
+                  <span><small>Web</small>Domain website</span>
+                  <span><small>Reporting</small>Salesforce dashboards</span>
                   <span><small>Compliance</small>Product classification</span>
                 </div>
               </article>
@@ -283,7 +294,7 @@
           <p>Production software and focused builds across full-stack, backend, automation, data, and AI. Built with AI-assisted development; I own the design, testing, and deployment.</p>
         </div>
 
-        <article class="featured-project reveal">
+        <article class="featured-project reveal" id="project-morales">
           <div class="morales-preview" role="img" aria-label="Preview of the Morales Rental Homes website">
             <div class="morales-bar">
               <div class="morales-brand"><span>MP</span><strong>Morales Properties<small>Single-family rental homes</small></strong></div>
@@ -327,7 +338,7 @@
           </div>
         </article>
 
-        <article class="featured-project featured-project-alt reveal">
+        <article class="featured-project featured-project-alt reveal" id="project-cbc">
           <div class="cbc-preview" role="img" aria-label="Preview of the CBC Teams inventory workspace">
             <div class="cbc-bar">
               <div class="cbc-brand"><span>CT</span><strong>CBC Teams<small>Inventory &amp; purchasing</small></strong></div>
@@ -395,7 +406,7 @@
         </article>
 
         <div class="project-grid">
-          <article class="project-card reveal">
+          <article class="project-card reveal" id="project-epd">
             <a class="project-image" href="https://engineering-productivity-dashboard.vercel.app" target="_blank" rel="noopener" aria-label="Open the Engineering Productivity Dashboard live demo">
               <img src="assets/projects/engineering-dashboard-cover.webp" alt="" width="1200" height="768" loading="lazy" decoding="async" />
               <span aria-hidden="true">Live demo ↗</span>
@@ -412,7 +423,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card reveal" id="project-wizardai">
             <a class="project-image" href="https://wizardai.onrender.com" target="_blank" rel="noopener" aria-label="Open the WizardAI live demo">
               <img src="assets/projects/wizard-ai-cover.webp" alt="" width="1200" height="768" loading="lazy" decoding="async" />
               <span aria-hidden="true">Live demo ↗</span>
@@ -430,7 +441,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card reveal" id="project-fanalytics">
             <a class="project-image" href="https://github.com/fernandosanchezscipts/F-Analytics" target="_blank" rel="noopener" aria-label="Open the F-Analytics source code">
               <img src="assets/projects/f-analytics-cover.webp" alt="" width="1200" height="751" loading="lazy" decoding="async" />
               <span aria-hidden="true">View source ↗</span>
@@ -455,24 +466,67 @@
           <h2 id="contact-title">Let's <em>connect.</em></h2>
           <p>Questions about a project on this page, a process worth automating, or engineering in general? I'd be glad to hear from you.</p>
           <div class="contact-actions">
-            <a class="button button-light" href="mailto:fernandosnhz@gmail.com">fernandosnhz@gmail.com <span aria-hidden="true">↗</span></a>
+            <div class="email-group">
+              <a class="button button-light" href="mailto:fernandosnhz@gmail.com"><span class="email-text">fernandosnhz@gmail.com</span> <span aria-hidden="true">↗</span></a>
+              <button class="button button-light button-icon copy-email" type="button" aria-label="Copy email address" title="Copy email address" hidden>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>
+              </button>
+            </div>
             <a class="button button-ghost" href="https://www.linkedin.com/in/fernandodsanchez/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
             <a class="button button-ghost" href="https://github.com/fernandosanchezscipts" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
           </div>
+          <p class="contact-meta"><span>San Antonio, Texas</span><span class="local-time" hidden> · <span class="nowrap"><time id="local-time"></time> local time</span></span></p>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer shell">
-      <a class="brand" href="#top" aria-label="Fernando Sanchez, back to top"><span class="brand-mark" aria-hidden="true">FS</span><span class="brand-name">Fernando Sanchez</span></a>
-      <p>Software engineer · San Antonio, Texas</p>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/fernandodsanchez/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://github.com/fernandosanchezscipts" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="mailto:fernandosnhz@gmail.com">Email ↗</a>
+    <footer class="site-footer">
+      <div class="shell footer-top">
+        <div class="footer-intro">
+          <a class="brand" href="#top" aria-label="Fernando Sanchez, back to top"><span class="brand-mark" aria-hidden="true">FS</span><span class="brand-name">Fernando Sanchez</span></a>
+          <p>Software engineer in San Antonio, Texas, building full-stack applications, backend services, and workflow automation.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <p class="footer-label">Navigate</p>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-links">
+          <p class="footer-label">Connect</p>
+          <a href="https://www.linkedin.com/in/fernandodsanchez/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/fernandosanchezscipts" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="mailto:fernandosnhz@gmail.com">Email ↗</a>
+        </div>
       </div>
-      <span class="footer-copy">© <span id="year">2026</span> Fernando Sanchez</span>
+      <p class="footer-wordmark" aria-hidden="true">Fernando <em>Sanchez.</em></p>
+      <div class="shell footer-bottom">
+        <span class="footer-copy">© <span id="year">2026</span> Fernando Sanchez</span>
+        <span>Built with HTML, CSS, and JavaScript</span>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </footer>
+
+    <dialog class="palette" id="palette" aria-label="Quick navigation">
+      <div class="palette-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        <input id="palette-input" type="text" role="combobox" aria-label="Search sections, projects, and links" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search sections, projects, and links…" />
+        <kbd>esc</kbd>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox" aria-label="Results"></ul>
+      <p class="palette-empty" hidden>No matches. Try “projects”, “email”, or “GitHub”.</p>
+      <div class="palette-foot" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+        <span><kbd>↵</kbd> Open</span>
+        <span><kbd>esc</kbd> Close</span>
+      </div>
+    </dialog>
+
+    <div class="toast" role="status" aria-live="polite">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+      <span class="toast-text"></span>
+    </div>
 
     <script src="script.js"></script>
   </body>

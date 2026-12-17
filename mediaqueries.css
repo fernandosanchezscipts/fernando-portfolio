@@ -98,8 +98,12 @@
     left: 4%;
   }
 
-  .site-footer {
-    gap: 36px;
+  .palette-trigger-label {
+    display: none;
+  }
+
+  .palette-trigger {
+    padding-left: 11px;
   }
 }
 
@@ -113,8 +117,13 @@
   }
 
   .desktop-nav,
-  .nav-cta {
+  .nav-actions {
     display: none;
+  }
+
+  .hero::before {
+    -webkit-mask-image: radial-gradient(ellipse 70% 34% at 50% 74%, #000 0%, transparent 72%);
+    mask-image: radial-gradient(ellipse 70% 34% at 50% 74%, #000 0%, transparent 72%);
   }
 
   .menu-toggle {
@@ -294,17 +303,20 @@
   }
 
   .site-footer {
-    grid-template-columns: 1fr auto;
-    gap: 22px 30px;
-    padding-block: 44px;
+    padding-top: 72px;
   }
 
-  .site-footer > p {
-    display: none;
+  .footer-top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 24px;
   }
 
-  .footer-copy {
+  .footer-intro {
     grid-column: 1 / -1;
+  }
+
+  .footer-wordmark {
+    margin-top: 64px;
   }
 }
 
@@ -312,6 +324,7 @@
   :root {
     --shell: calc(100% - 32px);
     --radius-lg: 27px;
+    --header-h: 70px;
   }
 
   .nav-shell {
@@ -551,19 +564,39 @@
     padding-block: 110px;
   }
 
-  .contact-inner > p:not(.eyebrow) {
+  .contact-inner > p:not(.eyebrow):not(.contact-meta) {
     font-size: 16px;
   }
 
-  .site-footer {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding-block: 40px;
+  .email-group {
+    width: 100%;
   }
 
-  .footer-links {
-    flex-wrap: wrap;
-    gap: 14px 22px;
+  .email-group .button:first-child {
+    width: auto;
+    flex: 1;
+  }
+
+  .email-group .button-icon {
+    width: 52px;
+  }
+
+  .site-footer {
+    padding-top: 64px;
+  }
+
+  .footer-wordmark {
+    margin-top: 52px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .back-to-top {
+    margin-top: 8px;
   }
 }
 
@@ -589,5 +622,13 @@
 
   .portrait-note > span:last-child {
     white-space: normal;
+  }
+
+  .email-group > .button:first-child {
+    padding-inline: 18px;
+  }
+
+  .email-group > .button:first-child > [aria-hidden="true"] {
+    display: none;
   }
 }
